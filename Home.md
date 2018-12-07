@@ -18,7 +18,7 @@ Create a Secure Gateway tunnel to make serverless functions communicate with on-
 
 # Summary
 
-This code pattern demonstrates the use of serverless computing and on-premise resources. On-premise resources such as databases and web applications can be securely accessed by serverless functions with the use of a Secure Gateway tunnel. The serverless functions can then be triggered through events and/or REST APIs.
+This code pattern demonstrates the use of serverless computing and on-premise resources. On-premise resources such as databases and web applications can be securely accessed by serverless functions with the use of a Secure Gateway tunnel. The serverless functions can then be triggered through events or REST APIs.
 
 # Technologies
 
@@ -61,14 +61,11 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Components and services
 
-> List all components and services that play a prominent role in your pattern. Components are IBM products, any open source project, or solutions that are NOT IBM Cloud Services. Services are services available in the IBM Cloud (public) Catalog.
-
-> To view all components see [http://developer.ibm.com/components](http://developer.ibm.com/components).
-
-> To view services, see [https://console.bluemix.net/catalog/](https://console.bluemix.net/catalog/)
-
 * IBM Cloud
 * Docker
+
+Services
+
 * IBM Cloud Functions
 * IBM Secure Gateway
 
@@ -77,8 +74,6 @@ When the reader has completed this Code Pattern, they will understand how to:
 * Node.js
 
 # Related IBM Developer content
-
-> List any IBM Developer resources that are closely related to this pattern, such as other patterns, blog posts, tutorials, etc..
 
 * [Run serverless functions with stock market data at rest](https://developer.ibm.com/patterns/run-serverless-functions-with-stock-market-data-at-rest/)
 * [Create a hybrid cloud with API Connect and Secure Gateway](https://developer.ibm.com/patterns/create-hybrid-cloud-api-connect-secure-gateway/)
@@ -91,13 +86,9 @@ When the reader has completed this Code Pattern, they will understand how to:
 * [Minio](https://minio.io/): An open source object storage server compatible with S3 APIs
 
 # Announcement
-> Every pattern must have an announcement post that introduces it. The announcement should explain why the pattern is important or useful. The announcement is an invitation to try the pattern; you can expand on why you created the pattern, discuss any challenges that you overcame, or expand on the technologies that you're using.
-
-> *Announcements should be at least 2-3 paragraphs*
-
-> The Secure Gateway Service provides a quick, easy, and secure solution to connect anything to anything. The solution provides a persistent connection between on-premises or third party cloud environments and the IBM Cloud.
-
 
 Hybrid cloud is when you both utilize private and public cloud. For instance, you may be using on-premise database and storage for your sensitive data. At the same time, you may be using public cloud platform for the other parts of your architecture like web applications or static files. One challenge can be trying to tap into on-premise resources from the public cloud. Serverless is one public cloud resource that's available for developers to use and in order for serverless functions to interact with on-premise resources, you would need a tunnel that connects them. The Secure Gateway service allows you to connect your serverless functions to your on-premise resources.
 
-Even though public cloud is becoming more popular, some solutions would still want to use on-premises or private cloud platform to handle sensitive data or workloads. Using Secure Gateway service allows the connection between the two platforms, public and private. The code pattern uses local deployments of CouchDB and Minio as the on-premise resources and uses Docker to easily deploy them.
+Even though public cloud is becoming more popular, some solutions would still want to use on-premises or private cloud environment to handle sensitive data or workloads. Using Secure Gateway service allows the connection between the two platforms, public and private. The Secure Gateway service is a quick and simple solution to quickly set up the communication between your public and private environments. The code pattern uses local deployments of CouchDB and Minio as the on-premise resources and uses Docker to easily deploy them.
+
+You can try working with this code pattern and see how you can implement your own serverless functions with your existing on-premise resources.
